@@ -26,11 +26,14 @@ Every change is version-controlled. If it's not in Git, it doesn't exist.
 
 **Completed:**
 
+- Local environment
+- Git and GitHub
+- SSH configuration
+- Project structure
+
 ### ✅ Phase 1 – Linux Hardening
 
 **Completed:**
-
-Implemented:
 
 - Base packages
 - Chrony time synchronization
@@ -44,7 +47,7 @@ Implemented:
 
 **Phase 1 Status:** ✅ Complete
 
-### 🚧 Phase 2 – Docker Platform
+### ✅ Phase 2 – Docker Platform
 
 **Completed:**
 
@@ -80,6 +83,16 @@ Implemented:
 - End-to-end CI/CD verification
 
 **Phase 3 Status:** ✅ Complete
+
+### 🚧 Phase 4 – Kubernetes and GitOps
+
+**Started:**
+
+- Kubernetes manifests for a first Nginx service (`k8s/homelab/`)
+- Argo CD application definition (`k8s/argocd/`)
+
+**Phase 4 Status:** 🚧 In progress
+
 ---
 
 ## Target Architecture
@@ -110,9 +123,13 @@ Prometheus + Loki + Grafana
 
 ```
 homelab-as-code/
+├── .github/workflows/   # CI/CD
+├── docker/
 ├── docs/
 ├── inventory/
+├── k8s/                 # Kubernetes and Argo CD
 ├── playbooks/
+├── templates/
 ├── ansible.cfg
 └── README.md
 ```
@@ -123,11 +140,11 @@ homelab-as-code/
 
 - [x] Phase 0 — Environment setup
 - [x] Phase 1 — Linux hardening with Ansible
-- [x] Phase 2 — Docker & k3s
-- [x] Phase 3 — GitOps
-- [ ] Phase 4 — Observability
-- [ ] Phase 5 — Security monitoring
-- [ ] Phase 6 — CI/CD
+- [x] Phase 2 — Docker platform
+- [x] Phase 3 — CI/CD
+- [ ] Phase 4 — Kubernetes (k3s) and GitOps (in progress)
+- [ ] Phase 5 — Observability
+- [ ] Phase 6 — Security monitoring
 
 ---
 
